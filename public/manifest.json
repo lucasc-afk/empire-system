@@ -1,0 +1,19 @@
+{
+  "name": "雙帝國超級政務系統 | CHANG & WU EMPIRE",
+  "short_name": "雙帝國政務",
+  "description": "CHANG EMPIRE & WU EMPIRE 聯合政務、戶政、國防、財政、外交與領土管理終端",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060B16",
+  "theme_color": "#0A192F",
+  "icons": [
+    {
+      "src": "./icons/empire-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

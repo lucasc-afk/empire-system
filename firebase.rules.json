@@ -1,0 +1,116 @@
+{
+  "rules": {
+    "publicVerify": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'QI53z2K8OiaIi5MaU8JyiWebbTS2'"
+    },
+    "config": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'QI53z2K8OiaIi5MaU8JyiWebbTS2'",
+      "treasury": {
+        ".write": "auth != null"
+      },
+      "nationalDayEnvelope": {
+        "claimedBy": {
+          "$uid": {
+            ".write": "auth != null && (auth.uid === $uid || auth.uid === 'QI53z2K8OiaIi5MaU8JyiWebbTS2')"
+          }
+        }
+      }
+    },
+    "users": {
+      ".read": "auth != null",
+      "$uid": {
+        ".write": "auth != null && (auth.uid === 'QI53z2K8OiaIi5MaU8JyiWebbTS2' || auth.uid === $uid)",
+        "balances": {
+          ".write": "auth != null"
+        }
+      }
+    },
+    "notifications": {
+      "$uid": {
+        ".read": "auth != null && (auth.uid === $uid || auth.uid === 'QI53z2K8OiaIi5MaU8JyiWebbTS2')",
+        ".write": "auth != null"
+      }
+    },
+    "intelReports": {
+      ".read": "auth != null && auth.uid === 'QI53z2K8OiaIi5MaU8JyiWebbTS2'",
+      ".write": "auth != null"
+    },
+    "chats": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "visas": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "transactions": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "memorials": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "referendums": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "militaryOrders": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "chronicles": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "laws": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.uid === 'QI53z2K8OiaIi5MaU8JyiWebbTS2'"
+    },
+    "treaties": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "courtCases": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.uid === 'QI53z2K8OiaIi5MaU8JyiWebbTS2'"
+    },
+    "honorLogs": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.uid === 'QI53z2K8OiaIi5MaU8JyiWebbTS2'"
+    },
+    "news": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "shopItems": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.uid === 'QI53z2K8OiaIi5MaU8JyiWebbTS2'",
+      "$itemId": {
+        "ownerUid": {
+          ".write": "auth != null"
+        },
+        "ownerName": {
+          ".write": "auth != null"
+        },
+        "soldAt": {
+          ".write": "auth != null"
+        }
+      }
+    },
+    "mapMarkers": {
+      ".read": "auth != null",
+      ".write": "auth != null && auth.uid === 'QI53z2K8OiaIi5MaU8JyiWebbTS2'",
+      "$markerId": {
+        "ownerUid": {
+          ".write": "auth != null"
+        },
+        "ownerName": {
+          ".write": "auth != null"
+        }
+      }
+    }
+  }
+}
